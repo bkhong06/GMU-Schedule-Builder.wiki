@@ -1,6 +1,6 @@
 Use Case Diagram:
 
-[UseCaseDiagram.drawio.1.pdf](https://github.com/user-attachments/files/25863277/UseCaseDiagram.drawio.1.pdf)
+[UseCaseDiagram.drawio (2).pdf](https://github.com/user-attachments/files/25863498/UseCaseDiagram.drawio.2.pdf)
 
 * Use Case 1: Search For Course 
   * Students can search for course via abbreviated department number and course number (i.e. CS 110) or course title (Essentials of Computer Science)
@@ -24,7 +24,14 @@ Use Case Diagram:
   * Time blocks indicate exact start and end times and room number 
 * Use Case 4: Export Schedule as PDF
   * Exports a time table and a tabular listing of classes as a PDF to download 
-* Use Case 5: Edit Course Listing 
-  * System Administrators can modify the course listing in case of any missing/incorrect information 
-
+* Use Case 5: Load course listing 
+  * Data for all available courses for the term is extracted from the GMU Registrar
+* Use Case 6: Edit course listing
+  * System Administrators can modify the course listing (useful when courses haven't been loaded correctly from the registrar or a change has occurred) 
+  * Use Case 6a: Remove Course
+    * Removes course entirely from course listing 
+  * Use Case 6b: Add Course
+    * Adds course to course listing 
+  * Use Case 6c: Edit Course Information 
+    * Modify information of a course (e.g. course title, meeting time, instructor, etc.) 
    
