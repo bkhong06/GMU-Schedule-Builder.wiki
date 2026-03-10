@@ -4,7 +4,6 @@ Use Case Diagram:
 
 * Use Case 1: Search For Course 
   * Students can search for course via abbreviated department number and course number (i.e. CS 110) or course title (Essentials of Computer Science)
-  * Course Listing comes from the GMU Registrar 
   * Use Case 1a: Search for Course within specified time
     * Student can search for courses within a time period (e.g 9:00 AM to 12:00 PM)
   * Use Case 1b: Search for Course with specified modality
