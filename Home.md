@@ -1,6 +1,6 @@
 Use Case Diagram:
 
-[UseCaseDiagram.drawio (1).pdf](https://github.com/user-attachments/files/25862510/UseCaseDiagram.drawio.1.pdf)
+[UseCaseDiagram.drawio.1.pdf](https://github.com/user-attachments/files/25863277/UseCaseDiagram.drawio.1.pdf)
 
 * Use Case 1: Search For Course 
   * Students can search for course via abbreviated department number and course number (i.e. CS 110) or course title (Essentials of Computer Science)
