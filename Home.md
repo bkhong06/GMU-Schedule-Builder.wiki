@@ -1,4 +1,4 @@
-Use Case Diagram:
+## Use Case Diagram
 
 [UseCaseDiagram.drawio (2).pdf](https://github.com/user-attachments/files/25863498/UseCaseDiagram.drawio.2.pdf)
 
@@ -6,10 +6,10 @@ Use Case Diagram:
   * Students can search for course via abbreviated department number and course number (i.e. CS 110) or course title (Essentials of Computer Science)
   * Use Case 1a: Search for Course within specified time
     * Student can search for courses within a time period (e.g 9:00 AM to 12:00 PM)
-  * Use Case 1b: Search for Course with specified modality
-    * Student can search for courses with classroom style (e.g. in-person, online, asynchronous) 
-  * Use Case 1c: Search for Course within specified days of the week
+  * Use Case 1b: Search for Course within specified days of the week
     * Student can search for courses that occur on specified days (e.g. courses that occur on both Mondays and Wednesdays) 
+  * Use Case 1c: Search for Course with specified modality
+    * Student can search for courses with classroom style (e.g. in-person, online, asynchronous) 
   * Use Case 1d: Search for Course with specified campus
     * Student can search for courses within a specific GMU campus (e.g. Fairfax, Arlington, Online, etc.) 
 * Use Case 2: Edit Schedule
