@@ -2,6 +2,12 @@
 
 The GMU Schedule Maker helps students quickly build and experiment with class schedules without the complexity of Patriot Web. Students can easily add, and remove courses with just a single click, which are instantly shown in a timetable. Students can easily explore multiple schedule combinations to find the best one that works for them. Additionally, the timetable allows students to see not only class time blocks, but also exact meeting times and room numbers — a useful tool for students navigating the first week of classes. 
 
+## System Sketch 
+
+![System Sketch](https://github.com/user-attachments/assets/bbc5907c-2b53-497e-8f47-f82d1a4ce1ef)
+
+Users can search for classes via a search bar. Students can add any class from the filtered classes displayed. This adds a class into a schedule list, which is a table listing each class the student has, including important information such as instructor information, modality, etc. Students can easily delete classes using this schedule list. This schedule list is used by the time table to visually display the times of each class using time blocks on a weekly calendar. Students can interact with the timetable to export it. 
+
 ## Use Case Diagram
 
 ![UseCaseDiagram drawio 2 (2)_page-0001](https://github.com/user-attachments/assets/685ee6ef-5766-4d1c-b5c2-e5cc2bd7d6a9)
