@@ -26,7 +26,7 @@ Students will be able to export the schedule time table and list into a PDF.
 
 ### 2. User Story 2: Filter for meeting time
 
-<img width="1920" height="450" alt="Brainstorm Storyboard Whiteboard (1)" src="https://github.com/user-attachments/assets/8efdec66-caf9-4ad7-a4f9-9518dd835409" />
+<img width="1920" height="500" alt="Brainstorm Storyboard Whiteboard (1)" src="https://github.com/user-attachments/assets/8efdec66-caf9-4ad7-a4f9-9518dd835409" />
 
 ### 3. User Story 3: Filter for Meeting Days
 
