@@ -1,4 +1,4 @@
-## System Overview
+# System Overview
 
 The GMU Schedule Maker helps students quickly build and experiment with class schedules without the complexity of Patriot Web. Students can easily add, and remove courses with just a single click, which are instantly shown in a timetable. Students can easily explore multiple schedule combinations to find the best one that works for them. Additionally, the timetable allows students to see not only class time blocks, but also exact meeting times and room numbers — a useful tool for students navigating the first week of classes. 
 
@@ -8,9 +8,41 @@ The GMU Schedule Maker helps students quickly build and experiment with class sc
 
 Users can search for classes via a search bar. The search bar filters for classes that fit the students' search criteria (using the GMU Course List as the source of such information). Students can add any class from the filtered classes displayed. This adds a class into a schedule list, which is a table listing each class the student has, including important information such as instructor information, modality, etc. Students can easily delete classes using this schedule list. This schedule list is used by the time table to visually display the times of each class using time blocks on a weekly calendar. Students can interact with the timetable to export it. 
 
+# Feature List
+### 1. Course Search and Filtering
+Students will search for courses via a search bar with either the course code (i.e. CS 112) or course name. Additional settings in the search bar can filter courses via meeting times, campus, modality (in-person, asynchronous, online). The filtered courses will be displayed in a table format below the search bar. 
+### 2. Course Schedule List
+Students can add courses from the results of the search filter with a single click. Students can also remove courses from the list with a single click. Courses are displayed in list format, with key information such as number of credits per course and total credits. The list can flag time conflicts and missing linked courses (i.e. missing lab). 
+### 3. Course Timetable
+The course listing is displayed on a large timetable. Each course block not only lists its course code but also the room number and exact start and end times. 
+### 4. Schedule Export
+Students will be able to export the schedule time table and list into a PDF.
+
+# Feature 1: Course Search and Filtering Storyboards
+
+### 1. User Story 1: Filtering by course code or course name
+
+
+
+### 2. User Story 2: Filter for meeting time
+
+### 3. User Story 3: Filter for Meeting Days
+
+### 4. User Story 4: Filtering by Modality
+
+![storyboard_page-0001](https://github.com/user-attachments/assets/c72f41c7-d69a-44c6-9b4f-c41ebf412f77)
+
+### 5. User Story 5: Filter by Campus
+
+![Filter by Campus v3_page-0001](https://github.com/user-attachments/assets/146b46e0-8f58-49e2-859a-16d3ed5aa109)
+
+# Use Cases
+
 ## Use Case Diagram
 
 ![UseCaseDiagram drawio 2 (2)_page-0001](https://github.com/user-attachments/assets/685ee6ef-5766-4d1c-b5c2-e5cc2bd7d6a9)
+
+## Use Cases Description
 
 * Use Case 1: Search For Course 
   * Students can search for course via abbreviated department number and course number (i.e. CS 110) or course title (Essentials of Computer Science)
