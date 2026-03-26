@@ -30,6 +30,8 @@ Students will be able to export the schedule time table and list into a PDF.
 
 ### 3. User Story 3: Filter for Meeting Days
 
+![Ariel storyboard](https://github.com/user-attachments/assets/4dd27f65-7664-4635-b75e-092af9ae2fae)
+
 ### 4. User Story 4: Filtering by Modality
 
 ![storyboard_page-0001](https://github.com/user-attachments/assets/c72f41c7-d69a-44c6-9b4f-c41ebf412f77)
