@@ -1,6 +1,10 @@
+## System Overview
+
+The GMU Schedule Maker helps students quickly build and experiment with class schedules without the complexity of Patriot Web. Students can easily add, and remove courses with just a single click, which are instantly shown in a timetable. Students can easily explore multiple schedule combinations to find the best one that works for them. Additionally, the timetable allows students to see not only class time blocks, but also exact meeting times and room numbers — a useful tool for students navigating the first week of classes. 
+
 ## Use Case Diagram
 
-[UseCaseDiagram.drawio (2).pdf](https://github.com/user-attachments/files/25863498/UseCaseDiagram.drawio.2.pdf)
+![UseCaseDiagram drawio 2 (2)_page-0001](https://github.com/user-attachments/assets/685ee6ef-5766-4d1c-b5c2-e5cc2bd7d6a9)
 
 * Use Case 1: Search For Course 
   * Students can search for course via abbreviated department number and course number (i.e. CS 110) or course title (Essentials of Computer Science)
