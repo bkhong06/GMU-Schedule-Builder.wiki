@@ -22,7 +22,7 @@ Students will be able to export the schedule time table and list into a PDF.
 
 ### 1. User Story 1: Filtering by course code or course name
 
-
+![storyboard1](https://github.com/user-attachments/assets/ccc3dbac-55f4-44c3-b024-f717f85afa43)
 
 ### 2. User Story 2: Filter for meeting time
 
