@@ -20,23 +20,23 @@ Students will be able to export the schedule time table and list into a PDF.
 
 # Feature 1: Course Search and Filtering Storyboards
 
-### 1. User Story 1: Filtering by course code or course name
+### 1. User Story 1: “As a GMU student, I want to search for courses by typing either a course code or a course name so that I can find classes quickly without memorizing every course number."
 
 ![storyboard1](https://github.com/user-attachments/assets/ccc3dbac-55f4-44c3-b024-f717f85afa43)
 
-### 2. User Story 2: Filter for meeting time
+### 2. User Story 2: “As a GMU student with a long commute, I want to easily filter courses by meeting times so that I can avoid early morning or late evening classes."
 
 ![Brainstorm Storyboard Whiteboard (1)](https://github.com/user-attachments/assets/83dbb76c-15d2-4454-9126-48d9e55ce2fe)
 
-### 3. User Story 3: Filter for Meeting Days
+### 3. User Story 3: “As a GMU student who also works, I want to be able to filter my courses on specific days, so it doesn’t conflict with my work schedule.”
 
 ![Ariel storyboard](https://github.com/user-attachments/assets/4dd27f65-7664-4635-b75e-092af9ae2fae)
 
-### 4. User Story 4: Filtering by Modality
+### 4. User Story 4: “As a GMU student who works part-time, I want to filter search results by modality (in-person, online, or asynchronous) so that I can find sections that fit around my work schedule, especially asynchronous ones.”
 
 ![storyboard_page-0001](https://github.com/user-attachments/assets/c72f41c7-d69a-44c6-9b4f-c41ebf412f77)
 
-### 5. User Story 5: Filter by Campus
+### 5. User Story 5: “As a GMU student who takes classes at multiple campuses, I want to filter courses by campus location so that I can plan a schedule where all my classes are at the same campus on the same day."
 
 ![Filter by Campus v3_page-0001](https://github.com/user-attachments/assets/146b46e0-8f58-49e2-859a-16d3ed5aa109)
 
