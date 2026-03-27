@@ -18,7 +18,7 @@ The course listing is displayed on a large timetable. Each course block not only
 ### 4. Schedule Export
 Students will be able to export the schedule time table and list into a PDF.
 
-# Feature 1: Course Search and Filtering - Consolidated Storyboard
+# Consolidated Storyboard for Feature 1: Course Search and Filtering
 
 ![Consolidated Storyboard](https://github.com/user-attachments/assets/05998da2-6ad7-49b3-9f98-ebaa27ea761b)
 
