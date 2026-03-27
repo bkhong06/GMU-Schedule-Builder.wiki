@@ -20,7 +20,7 @@ Students will be able to export the schedule time table and list into a PDF.
 
 # Consolidated Storyboard for Feature 1: Course Search and Filtering
 
-![Consolidated Storyboard (1)](https://github.com/user-attachments/assets/f3b4858e-39bf-48ef-be44-458c851600a1)
+![Consolidated Storyboard (3)](https://github.com/user-attachments/assets/93cbc833-b8b8-456f-95a5-755775e85dae)
 
 # Use Cases
 
