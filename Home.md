@@ -1,6 +1,6 @@
 # System Overview
 
-The GMU Schedule Maker helps students quickly build and experiment with class schedules without the complexity of Patriot Web. Students can easily add, and remove courses with just a single click, which are instantly shown in a timetable. Students can easily explore multiple schedule combinations to find the best one that works for them. Additionally, the timetable allows students to see not only class time blocks, but also exact meeting times and room numbers — a useful tool for students navigating the first week of classes. 
+The GMU Schedule Planner helps students quickly build and experiment with class schedules without the complexity of Patriot Web. Students can easily add, and remove courses with just a single click, which are instantly shown in a timetable. Students can easily explore multiple schedule combinations to find the best one that works for them. Additionally, the timetable allows students to see not only class time blocks, but also exact meeting times and room numbers — a useful tool for students navigating the first week of classes. 
 
 ## System Sketch 
 
