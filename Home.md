@@ -64,7 +64,7 @@ Students will be able to export the schedule time table and list into a PDF.
 
 # Challenges Faced 
 
-The main challenge we faced was ensuring our GUI fit a variety of screens, especially if it was on a mobile device. We couldn't figure out a way to fit both the calendar and the search feature on the same screen without one covering the other up. We also had trouble implementing the logic for the meeting time filter. By allowing our users to type the time, it resulted in a bunch of edge cases that were difficult to keep track of (whether the user entered valid time, whether the time range is valid, etc.).
+The main challenge we faced was ensuring our GUI fit a variety of screens, especially if it was on a mobile device. We couldn't figure out a way to fit both the calendar and the search feature on the same screen without one covering the other up. We also had trouble implementing the logic for the meeting time filter. By allowing our users to type the time, it resulted in a bunch of edge cases that were difficult to keep track of (whether the user entered valid time, whether the time range is valid, etc.). It also made making errors from the standpoint of the user easier. 
 
 # Implementation Summary
 
