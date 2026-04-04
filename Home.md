@@ -25,7 +25,7 @@ Administrators will be able to load in the courses from the GMU course registrar
 
 ## Use Case Diagram
 
-![UseCaseDiagram drawio 2 (2)_page-0001](https://github.com/user-attachments/assets/685ee6ef-5766-4d1c-b5c2-e5cc2bd7d6a9)
+![UseCaseDiagram (1)](https://github.com/user-attachments/assets/f26bc0c6-72b9-45ec-9f43-205f2f4bde6e)
 
 ## Use Cases Description
 
@@ -48,17 +48,15 @@ Administrators will be able to load in the courses from the GMU course registrar
 * Use Case 3: Display Timetable
   * After student edits schedule, a time table is displayed that uses colored blocks to visually indicate when certain classes occur 
   * Time blocks indicate exact start and end times and room number 
-* Use Case 4: Export Schedule as PDF
-  * Exports a time table and a tabular listing of classes as a PDF to download 
-* Use Case 5: Load course listing 
+* Use Case 4: Load course listing 
   * Data for all available courses for the term is extracted from the GMU Registrar
-* Use Case 6: Edit course listing
+* Use Case 5: Edit course listing
   * System Administrators can modify the course listing (useful when courses haven't been loaded correctly from the registrar or a change has occurred) 
-  * Use Case 6a: Remove Course
+  * Use Case 5a: Remove Course
     * Deletes course entirely from course listing 
-  * Use Case 6b: Add Course
+  * Use Case 5b: Add Course
     * Appends course to course listing 
-  * Use Case 6c: Edit Course Information 
+  * Use Case 5c: Edit Course Information 
     * Modify information of a course (e.g. course title, meeting time, instructor, etc.) 
 
 # Challenges Faced 
@@ -69,7 +67,7 @@ The main challenge we faced was ensuring our GUI fit a variety of screens, espec
 
 ![UseCaseDiagram](https://github.com/user-attachments/assets/2ae8f3d8-dee0-4bb0-8a7a-29d30e10bc5f)
 
-For our use case diagram, we added an enable list view use case. We decided this because users can add asynchronous courses to their schedule; however, asynchronous courses cannot be viewed on the timetable, which makes it hard to confirm if they have been added and remove them. It also provides extra value by allowing users to see more detailed information. This is discussed in feature 1: https://github.com/bkhong06/GMU-Schedule-Builder/issues/1#issue-4050244034. We also added a generalization arrow to connect load courses to the edit course use case, as it is a specific case of editing courses. We wanted to clearly indicate that the system admin can choose to load in courses. This is discussed in Feature 2: https://github.com/bkhong06/GMU-Schedule-Builder/issues/27#issue-4202166862. 
+For our use case diagram, we added an enable list view use case. We decided this because users can add asynchronous courses to their schedule; however, asynchronous courses cannot be viewed on the timetable, which makes it hard to confirm if they have been added and remove them. It also provides extra value by allowing users to see more detailed information. This is discussed in Feature 1: https://github.com/bkhong06/GMU-Schedule-Builder/issues/1#issue-4050244034. We also added a generalization arrow to connect load courses to the edit course use case, as it is a specific case of editing courses. We wanted to clearly indicate that the system admin can choose to load in courses. This is discussed in Feature 2: https://github.com/bkhong06/GMU-Schedule-Builder/issues/27#issue-4202166862. 
 
 # Implementation Summary
 
