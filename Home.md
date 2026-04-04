@@ -45,7 +45,7 @@ Administrators will be able to load in the courses from the GMU course registrar
     * Student can append a course to their schedule 
   * Use Case 2b: Remove Course
     * Student can delete a course from their schedule
-* Use Case 3: Display Timetable
+* Use Case 3: View Timetable
   * After student edits schedule, a time table is displayed that uses colored blocks to visually indicate when certain classes occur 
   * Time blocks indicate exact start and end times and room number 
 * Use Case 4: Load course listing 
