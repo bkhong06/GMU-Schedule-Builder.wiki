@@ -4,7 +4,7 @@ The GMU Schedule Planner helps students quickly build and experiment with class 
 
 ## System Sketch 
 
-[System Sketch.pdf](https://github.com/user-attachments/files/26476503/System.Sketch.pdf)
+![System Sketch (1)](https://github.com/user-attachments/assets/14fe4d5a-20e7-48e2-a5ae-f8eb6d30d909)
 
 Users can search for classes via a search bar. The search bar filters for classes that fit the students' search criteria (using the GMU Course List as the source of such information). Students can add any class from the filtered classes displayed. This adds a class into a schedule list, which is a table listing each class the student has, including important information such as instructor information, modality, etc. Students can easily delete classes using this schedule list. This schedule list is used by the time table to visually display the times of each class using time blocks on a weekly calendar. It changes whenever the schedule list is added to or deleted from. 
 
