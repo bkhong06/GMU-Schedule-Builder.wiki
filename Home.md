@@ -67,5 +67,5 @@ The main challenge we faced was ensuring our GUI fit a variety of screens, espec
 
 # Implementation Summary
 
-The implementation consists of three main files: index.html, styles.css and script.js. index.html outlined the main structure of the website. styles.css set up the overall presentation (layout, colors, font, etc.). script.js implemented the logic for search bar and filters. 
+The implementation consists of three main files: index.html, styles.css and script.js. index.html outlined the main structure of the website. styles.css set up the overall presentation (layout, colors, font, etc.). script.js implemented the logic for the search/filtering and timetable.  
    
