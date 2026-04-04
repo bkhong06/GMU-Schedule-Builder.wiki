@@ -65,6 +65,12 @@ Administrators will be able to load in the courses from the GMU course registrar
 
 The main challenge we faced was ensuring our GUI fit a variety of screens, especially if it was on a mobile device. We couldn't figure out a way to fit both the calendar and the search feature on the same screen without one covering the other up. We also had trouble implementing the logic for the meeting time filter. By allowing our users to type the time, it resulted in a bunch of edge cases that were difficult to keep track of (whether the user entered valid time, whether the time range is valid, etc.). It also made making errors from the standpoint of the user easier. 
 
+# Revised Use Case Diagram Sprint 1
+
+![UseCaseDiagram](https://github.com/user-attachments/assets/2ae8f3d8-dee0-4bb0-8a7a-29d30e10bc5f)
+
+For our use case diagram, we added an enable list view use case. We decided this because users can add asynchronous courses to their schedule; however, asynchronous courses cannot be viewed on the timetable, which makes it hard to confirm if they have been added and remove them. It also provides extra value by allowing users to see more detailed information. We also added a generalization arrow to connect load courses to the edit course use case, as it is a specific case of editing courses. We wanted to clearly indicate that the system admin can choose to load in courses. 
+
 # Implementation Summary
 
 The implementation consists of three main files: index.html, styles.css and script.js. index.html outlined the main structure of the website. styles.css set up the overall presentation (layout, colors, font, etc.). script.js implemented the logic for the search/filtering and timetable.  
