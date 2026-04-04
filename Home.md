@@ -69,7 +69,7 @@ The main challenge we faced was ensuring our GUI fit a variety of screens, espec
 
 ![UseCaseDiagram](https://github.com/user-attachments/assets/2ae8f3d8-dee0-4bb0-8a7a-29d30e10bc5f)
 
-For our use case diagram, we added an enable list view use case. We decided this because users can add asynchronous courses to their schedule; however, asynchronous courses cannot be viewed on the timetable, which makes it hard to confirm if they have been added and remove them. It also provides extra value by allowing users to see more detailed information. We also added a generalization arrow to connect load courses to the edit course use case, as it is a specific case of editing courses. We wanted to clearly indicate that the system admin can choose to load in courses. 
+For our use case diagram, we added an enable list view use case. We decided this because users can add asynchronous courses to their schedule; however, asynchronous courses cannot be viewed on the timetable, which makes it hard to confirm if they have been added and remove them. It also provides extra value by allowing users to see more detailed information. This is discussed in feature 1: https://github.com/bkhong06/GMU-Schedule-Builder/issues/1#issue-4050244034. We also added a generalization arrow to connect load courses to the edit course use case, as it is a specific case of editing courses. We wanted to clearly indicate that the system admin can choose to load in courses. This is discussed in Feature 2: https://github.com/bkhong06/GMU-Schedule-Builder/issues/27#issue-4202166862. 
 
 # Implementation Summary
 
