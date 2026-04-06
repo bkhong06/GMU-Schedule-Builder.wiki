@@ -17,7 +17,7 @@ The course planning tool allows GMU students to build a schedule that fit their 
 
 Administrators will be able to load in the courses from the GMU course registrar. Once they are loaded in, administrators can add and delete courses as well as modify course attributes. Administrators can ensure that course information is correct and up-to-date, so students' planned schedules are accurate. 
 
-# Consolidated Storyboard for Feature 1: Course Search and Filtering
+# Consolidated Storyboard for Feature 1: Course Planning
 
 ![Consolidated Storyboard (8)](https://github.com/user-attachments/assets/25e60b9e-b154-4ae5-862f-110d8bbd4746)
 
