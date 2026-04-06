@@ -19,7 +19,7 @@ Administrators will be able to load in the courses from the GMU course registrar
 
 # Consolidated Storyboard for Feature 1: Course Search and Filtering
 
-![Consolidated Storyboard (5)](https://github.com/user-attachments/assets/fb2127f1-a38b-46c3-8922-330fbb92f551)
+![Consolidated Storyboard (6)](https://github.com/user-attachments/assets/9120c5a9-37bc-4acd-969f-0611b575c0dd)
 
 # Use Cases
 
