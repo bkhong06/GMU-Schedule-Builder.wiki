@@ -89,5 +89,5 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 
 # Software Reuse
 
-We did not reuse any outside code. 
+We did not reuse any outside software. 
    
