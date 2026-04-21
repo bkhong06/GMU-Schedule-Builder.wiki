@@ -72,4 +72,22 @@ The main challenge we faced was ensuring our GUI fit a variety of screens, espec
 # Implementation Summary
 
 The implementation consists of three main files: index.html, styles.css and script.js. index.html outlined the main structure of the website. styles.css set up the overall presentation (layout, colors, font, etc.). script.js implemented the logic for the search/filtering and timetable.  
+
+# Change Log
+
+For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript website. However, right after submitting the deliverable, we realized that putting the UI and business logic inside JavaScript file would make it much harder to manage our software's complexity and expand upon our code base. We also didn't have a database. Thus, we implemented a layered architecture. We used React to connect the UI to the business logic, and we used Firebase to connect the business logic to our database. 
+
+# Technology Used
+
+* HTML (Used for Layout)
+* CSS (Used for Styling)
+* JavaScript (Used for Logic)
+* React (UI Framework)
+* Firebase (Database)
+
+# Contributions and Design Decisions 
+
+# Software Reuse
+
+We did not reuse any outside code. 
    
