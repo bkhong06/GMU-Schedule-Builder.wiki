@@ -88,6 +88,8 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 
 # Contributions and Design Decisions 
 
+The work was divided across three different features. Originally, the following were separate functionalities combined into one massive feature as that was what the GTA suggested. However, since each component brought a clear value to the user, the professor said that it made more sense to delegate each component as a feature. Each feature generally had two people working on it simultaneously, with some exceptions with less complex features (i.e. Schedule List). 
+
 ### Enhanced Search Bar and Course Cards
 
 Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
@@ -103,4 +105,3 @@ Main Author: Ariel Zurita (100%)
 # Software Reuse
 
 We did not reuse any outside software. 
-   
