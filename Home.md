@@ -73,11 +73,13 @@ The main challenge we faced was ensuring our GUI fit a variety of screens, espec
 
 The implementation consists of three main files: index.html, styles.css and script.js. index.html outlined the main structure of the website. styles.css set up the overall presentation (layout, colors, font, etc.). script.js implemented the logic for the search/filtering and timetable.  
 
-# Change Log
+# Project Deliverable 04 
+
+## Change Log
 
 For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript website. However, right after submitting the deliverable, we realized that putting the UI and business logic inside JavaScript file would make it much harder to manage our software's complexity and expand upon our code base. We also didn't have a database. Thus, we implemented a layered architecture. We used React to connect the UI to the business logic, and we used Firebase to connect the business logic to our database. 
 
-# Technology Used
+## Technology Used
 
 * HTML (Used for Layout)
 * CSS (Used for Styling)
@@ -86,7 +88,7 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 * Firebase (Database)
 * Vite (Build Tool) 
 
-# Contributions and Design Decisions 
+## Contributions and Design Decisions 
 
 The work was divided across three different features. Originally, the following were separate functionalities combined into one massive feature as that was what the GTA suggested. However, since each component brought a clear value to the user, the professor said that it made more sense to delegate each component as a feature. Each feature generally had two people working on it simultaneously, with some exceptions with less complex features (i.e. Schedule List). 
 
@@ -102,6 +104,6 @@ Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
 
 Main Author: Ariel Zurita (100%) 
 
-# Software Reuse
+## Software Reuse
 
 We did not reuse any outside software. 
