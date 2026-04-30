@@ -81,11 +81,21 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 
 * HTML (Used for Layout)
 * CSS (Used for Styling)
-* JavaScript (Used for Logic)
+* TypeScript (Used for Business Logic)
 * React (UI Framework)
 * Firebase (Database)
 
 # Contributions and Design Decisions 
+
+Enhanced Search Bar and Course Cards
+
+Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
+
+Timetable
+
+Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
+
+Schedule List: Ariel Zurita (100%) 
 
 # Software Reuse
 
