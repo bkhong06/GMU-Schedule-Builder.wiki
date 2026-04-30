@@ -95,7 +95,7 @@ Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
 
 Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
 
-### Schedule List: 
+### Schedule List
 
 Main Author: Ariel Zurita (100%) 
 
