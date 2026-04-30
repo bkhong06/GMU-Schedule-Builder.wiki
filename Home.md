@@ -84,6 +84,7 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 * TypeScript (Used for Business Logic)
 * React (UI Framework)
 * Firebase (Database)
+* Vite (Build Tool) 
 
 # Contributions and Design Decisions 
 
