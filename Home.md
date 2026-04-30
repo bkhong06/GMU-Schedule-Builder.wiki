@@ -87,15 +87,15 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 
 # Contributions and Design Decisions 
 
-Enhanced Search Bar and Course Cards
+### Enhanced Search Bar and Course Cards
 
 Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
 
-Timetable
+### Timetable
 
 Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
 
-Schedule List: Ariel Zurita (100%) 
+### Schedule List: Ariel Zurita (100%) 
 
 # Software Reuse
 
