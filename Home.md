@@ -118,6 +118,8 @@ Ariel worked on implementing how the user would add and remove courses to and fr
 
 <img width="845" height="446" alt="AddSequenceDiagram drawio" src="https://github.com/user-attachments/assets/e15b664e-069c-4edb-bda1-2993166eecc8" />
 
+<img width="805" height="436" alt="RemoveSequenceDiagram drawio" src="https://github.com/user-attachments/assets/c94b907f-d9f9-4c29-8e4c-ff748fa60867" />
+
 ### Timetable
 
 Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
