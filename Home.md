@@ -100,7 +100,7 @@ The team leader, Bradley Khong, first came up with the high-level design of the 
 
 Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
 
-Bradley came up and implemented the UI of the enhanced search bar, including the course cards and the filter dropdown as well as setting up the FireStore for the master course list. Illiess worked on implementing the filtering logic. The primary files involved are App.tsx, FilterDropdown.tsx, and Sidebar.tsx. 
+Bradley came up and implemented the UI of the enhanced search bar, including the course cards and the filter dropdown as well as setting up the database for the master course list. Illiess worked on implementing the filtering logic. The primary files involved are App.tsx, FilterDropdown.tsx, and Sidebar.tsx. 
 
 <img width="755" height="1017" alt="EnhancedSearchBar drawio" src="https://github.com/user-attachments/assets/7f40c5d4-4794-4636-8adb-1f2f36512226" />
 
@@ -112,7 +112,7 @@ Bradley came up and implemented the UI of the enhanced search bar, including the
 
 Main Author: Ariel Zurita (100%) 
 
-Ariel worked on implementing how the user would add and remove courses to and from a schedule in CourseSchedule.tsx, save modifications to a database, and display the schedule as a detailed list in CourseListView.tsx.
+Ariel worked on implementing how the user would add and remove courses to and from a schedule in CourseSchedule.tsx, and display the schedule as a detailed list in CourseListView.tsx. Ariel also worked on saving the users' schedule to a database. 
 
 <img width="785" height="698" alt="ScheduleList drawio" src="https://github.com/user-attachments/assets/1d8802de-b548-44a5-a2e0-1757956dab91" />
 
@@ -124,7 +124,7 @@ Ariel worked on implementing how the user would add and remove courses to and fr
 
 Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
 
-Rayan worked on implementing the UI for displaying courses on the time blocks. Evan worked on the logistics of adding and removing courses to and from the timetable. The primary file is ScheduleCalendar.tsx. 
+Evan worked on the logistics of adding and removing courses to and from the timetable. Rayan worked on implementing the UI for displaying courses on the time blocks. The primary file is ScheduleCalendar.tsx. 
 
 <img width="805" height="777" alt="Timetable drawio" src="https://github.com/user-attachments/assets/a9b67e4d-ce45-4a8f-9b6d-d43d86a32640" />
 
