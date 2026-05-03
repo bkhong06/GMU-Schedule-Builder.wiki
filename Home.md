@@ -102,6 +102,10 @@ The team leader, Bradley Khong, first came up with the high-level design of the 
 
 <img width="835" height="797" alt="HighLevelUML drawio" src="https://github.com/user-attachments/assets/a883204d-8a23-4af7-a6ee-5ca1012618a9" />
 
+### View Switch Sequence Diagram
+
+<img width="764" height="776" alt="SwitchViews drawio" src="https://github.com/user-attachments/assets/04a481a2-c974-453b-a37e-c9d630acc8fc" />
+
 ### Feature 1: Enhanced Search Bar
 
 Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
