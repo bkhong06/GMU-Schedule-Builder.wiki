@@ -94,6 +94,8 @@ The work was divided across three different features. Originally, the following 
 
 The team leader, Bradley Khong, first came up with the high-level design of the project using a layered architecture. The App class acts as a bridge, connecting UI-focused classes to business logic-oriented classes like CourseSchedule. CourseSchedule then connects to the database, Firebase, for long-term persistence. The UI is primarily split between the SideBar and MainContent. MainContent can render either a calendar view or a list view.
 
+<img width="455" height="445" alt="ArchitectureHighLevel drawio" src="https://github.com/user-attachments/assets/1483c16a-fe1e-4c47-adca-62dc0d63f341" />
+
 <img width="835" height="797" alt="HighLevelUML drawio" src="https://github.com/user-attachments/assets/a883204d-8a23-4af7-a6ee-5ca1012618a9" />
 
 ### Feature 1: Enhanced Search Bar
