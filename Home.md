@@ -92,7 +92,7 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 
 The work was divided across three different features. Originally, the following were separate functionalities combined into one massive feature as that was what the GTA suggested. However, since each component brought a clear value to the user, the professor said that it made more sense to delegate each component as a feature. The three features are as follows: the enhanced search bar, the course list, and the time table. 
 
-To evenly divide the work, we first delegated one person to work on each feature. The remaining team members then would work on bits and pieces across the entire code. For instance, the team leader (Bradley Khong) would primarily work on laying out the GUI, and refactoring the code to fit a layered architecture, which included connecting the code to a database. The other team member, Evan, would help with the logic for particularly tricky areas of each feature, such as detecting time conflicts and converting text-based meetings times to minute-based values that could be used in a timetable. 
+To evenly divide the work, we first delegated one person to work on each feature. The remaining team members then would work on bits and pieces across the entire code. For instance, the team leader (Bradley Khong) would primarily work refactoring the code to fit a layered architecture and connecting the code to a database. The other team member, Evan, would help with the logic for particularly tricky areas of each feature, such as detecting time conflicts and converting text-based meetings times to minute-based values that could be used in a timetable. 
 
 Contributions are summarized below.
 
