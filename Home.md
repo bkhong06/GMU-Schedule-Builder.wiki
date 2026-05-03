@@ -116,13 +116,13 @@ Ariel worked on implementing how the user would add and remove courses to and fr
 
 <img width="785" height="698" alt="ScheduleList drawio" src="https://github.com/user-attachments/assets/1d8802de-b548-44a5-a2e0-1757956dab91" />
 
+<img width="845" height="446" alt="AddSequenceDiagram drawio" src="https://github.com/user-attachments/assets/e15b664e-069c-4edb-bda1-2993166eecc8" />
+
 ### Timetable
 
 Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
 
 <img width="805" height="777" alt="Timetable drawio" src="https://github.com/user-attachments/assets/a9b67e4d-ce45-4a8f-9b6d-d43d86a32640" />
-
-<img width="845" height="446" alt="AddSequenceDiagram drawio" src="https://github.com/user-attachments/assets/e15b664e-069c-4edb-bda1-2993166eecc8" />
 
 ## Software Reuse
 
