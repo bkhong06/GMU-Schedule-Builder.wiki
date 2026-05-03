@@ -92,17 +92,33 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 
 The work was divided across three different features. Originally, the following were separate functionalities combined into one massive feature as that was what the GTA suggested. However, since each component brought a clear value to the user, the professor said that it made more sense to delegate each component as a feature. Each feature generally had two people working on it simultaneously, with some exceptions with less complex features (i.e. Schedule List). 
 
+The team leader, Bradley Khong, first came up with the high-level design of the project using a layered architecture. The App class acts as a bridge, connecting UI-focused classes to business logic-oriented classes like CourseSchedule. CourseSchedule then connects to the database, Firebase, for long-term persistence. The UI is primarily split between the SideBar and MainContent. MainContent can render either a calendar view or a list view.
+
+<img width="835" height="797" alt="HighLevelUML drawio" src="https://github.com/user-attachments/assets/a883204d-8a23-4af7-a6ee-5ca1012618a9" />
+
 ### Enhanced Search Bar
 
 Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
+
+Bradley came up and implemented the UI of the enhanced search bar, including the course cards and the filter dropdown. Illiess worked on implementing the filtering logic as well as connecting it to the database. The primary files involved are App.tsx, FilterDropdown.tsx, and Sidebar.tsx. 
+
+<img width="755" height="1017" alt="EnhancedSearchBar drawio" src="https://github.com/user-attachments/assets/7f40c5d4-4794-4636-8adb-1f2f36512226" />
+
+<img width="525" height="456" alt="SearchSequeunceDiagram drawio" src="https://github.com/user-attachments/assets/b116eb1d-ab97-4881-965f-5039220a0aec" />
+
+<img width="675" height="466" alt="FilterDropDownSequence drawio" src="https://github.com/user-attachments/assets/b752685a-c691-41f5-93e1-cb8fa9e391fd" />
+
+### Schedule List
+
+Main Author: Ariel Zurita (100%) 
+
+<img width="785" height="698" alt="ScheduleList drawio" src="https://github.com/user-attachments/assets/1d8802de-b548-44a5-a2e0-1757956dab91" />
 
 ### Timetable
 
 Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
 
-### Schedule List
-
-Main Author: Ariel Zurita (100%) 
+<img width="805" height="777" alt="Timetable drawio" src="https://github.com/user-attachments/assets/a9b67e4d-ce45-4a8f-9b6d-d43d86a32640" />
 
 ## Software Reuse
 
