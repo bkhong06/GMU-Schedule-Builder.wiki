@@ -116,9 +116,9 @@ Ariel worked on implementing how the user would add and remove courses to and fr
 
 <img width="785" height="698" alt="ScheduleList drawio" src="https://github.com/user-attachments/assets/1d8802de-b548-44a5-a2e0-1757956dab91" />
 
-<img width="845" height="446" alt="AddSequenceDiagram drawio" src="https://github.com/user-attachments/assets/e15b664e-069c-4edb-bda1-2993166eecc8" />
+<img width="845" height="446" alt="AddSequenceDiagram drawio" src="https://github.com/user-attachments/assets/00c1bc79-77bb-4e1d-bd93-20776c9e2873" />
 
-<img width="805" height="436" alt="RemoveSequenceDiagram drawio" src="https://github.com/user-attachments/assets/c94b907f-d9f9-4c29-8e4c-ff748fa60867" />
+<img width="805" height="436" alt="RemoveSequenceDiagram drawio" src="https://github.com/user-attachments/assets/5e57ce55-8999-4b1c-b6db-0f658bd4c26a" />
 
 ### Timetable
 
