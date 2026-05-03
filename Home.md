@@ -90,57 +90,19 @@ For Project Deliverable 03, we stuck to a simple HTML, CSS and JavaScript websit
 
 ## Contributions and Design Decisions 
 
-The work was divided across three different features. Originally, the following were separate functionalities combined into one massive feature as that was what the GTA suggested. However, since each component brought a clear value to the user, the professor said that it made more sense to delegate each component as a feature. Each feature generally had two people working on it simultaneously, with some exceptions with less complex features (i.e. Schedule List). 
+The work was divided across three different features. Originally, the following were separate functionalities combined into one massive feature as that was what the GTA suggested. However, since each component brought a clear value to the user, the professor said that it made more sense to delegate each component as a feature. The three features are as follows: the enhanced search bar, the course list, and the time table. 
 
-The team leader, Bradley Khong, first came up with the high-level design of the project using a layered architecture. The App class acts as a bridge, connecting UI-focused classes to business logic-oriented classes like CourseSchedule. CourseSchedule then connects to the database, Firebase, for long-term persistence. The UI is primarily split between the SideBar and MainContent. MainContent can render either a calendar view or a list view.
+To evenly divide the work, we first delegated one person to work on each feature. The remaining team members then would work on bits and pieces across the entire code. For instance, the team leader (Bradley Khong) would primarily work on laying out the GUI, and refactoring the code to fit a layered architecture, which included connecting the code to a database. The other team member, Evan, would help with the logic for particularly tricky areas of each feature, such as detecting time conflicts and converting text-based meetings times to minute-based values that could be used in a timetable. 
 
-### Architecture Diagram
+Contributions are summarized below.
 
-<img width="455" height="445" alt="ArchitectureHighLevel drawio" src="https://github.com/user-attachments/assets/1483c16a-fe1e-4c47-adca-62dc0d63f341" />
-
-### High-level Class Diagram
-
-<img width="835" height="797" alt="HighLevelUML drawio" src="https://github.com/user-attachments/assets/a883204d-8a23-4af7-a6ee-5ca1012618a9" />
-
-### View Switch Sequence Diagram
-
-<img width="764" height="776" alt="SwitchViews drawio" src="https://github.com/user-attachments/assets/04a481a2-c974-453b-a37e-c9d630acc8fc" />
-
-### Feature 1: Enhanced Search Bar
-
-Main Authors: Bradley Khong (50%) and Iliess El Kasbi (50%)
-
-Bradley came up and implemented the UI of the enhanced search bar, including the course cards and the filter dropdown as well as setting up the database for the master course list. Illiess worked on implementing the filtering logic. The primary files involved are App.tsx, FilterDropdown.tsx, and Sidebar.tsx. 
-
-<img width="755" height="1017" alt="EnhancedSearchBar drawio" src="https://github.com/user-attachments/assets/7f40c5d4-4794-4636-8adb-1f2f36512226" />
-
-<img width="525" height="456" alt="SearchSequeunceDiagram drawio" src="https://github.com/user-attachments/assets/b116eb1d-ab97-4881-965f-5039220a0aec" />
-
-<img width="675" height="466" alt="FilterDropDownSequence drawio" src="https://github.com/user-attachments/assets/b752685a-c691-41f5-93e1-cb8fa9e391fd" />
-
-### Feature 2: Course List
-
-Main Author: Ariel Zurita (100%) 
-
-Ariel worked on implementing how the user would add and remove courses to and from a schedule in CourseSchedule.tsx, and display the schedule as a detailed list in CourseListView.tsx. Ariel also worked on saving the users' schedule to a database. 
-
-<img width="785" height="698" alt="ScheduleList drawio" src="https://github.com/user-attachments/assets/1d8802de-b548-44a5-a2e0-1757956dab91" />
-
-<img width="845" height="446" alt="AddSequenceDiagram drawio" src="https://github.com/user-attachments/assets/00c1bc79-77bb-4e1d-bd93-20776c9e2873" />
-
-<img width="805" height="436" alt="RemoveSequenceDiagram drawio" src="https://github.com/user-attachments/assets/5e57ce55-8999-4b1c-b6db-0f658bd4c26a" />
-
-### Timetable
-
-Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
-
-Evan worked on the logistics of adding and removing courses to and from the timetable. Rayan worked on implementing the UI for displaying courses on the time blocks. The primary file is ScheduleCalendar.tsx. 
-
-<img width="805" height="777" alt="Timetable drawio" src="https://github.com/user-attachments/assets/a9b67e4d-ce45-4a8f-9b6d-d43d86a32640" />
-
-<img width="845" height="446" alt="AddSequenceDiagram-Page-2 drawio" src="https://github.com/user-attachments/assets/14363429-812a-4689-a027-64cf40b400f5" />
-
-<img width="805" height="436" alt="RemoveSequenceDiagram-Page-2 drawio" src="https://github.com/user-attachments/assets/c6f7d6cb-ab1b-4422-8a57-a4c40a46b443" />
+| Team Member | Component | Files | Contribution | Diagrams |
+|---|---|---|---|---|
+| Bradley Khong | Enhanced Search (20%)<br>Course List (20%)<br>Timetable (20%) | App.tsx<br>MainContent.tsx<br>Sidebar.tsx<br>CourseListView.tsx<br>ScheduleCalendar.tsx<br>CourseSchedule.tsx | Transitioned Project Deliverable 03’s code to layered architecture, using React as the UI framework and Firebase as the database.<br>Implemented GUI for search, timetable, and course list.<br>Implemented logic for switching between views. | Architectural View<br>Conceptual Class Diagram<br>High-Level Class Diagram<br>View Switch Sequence Diagram |
+| Illies El Kasbi | Enhanced Search (60%) | Sidebar.tsx<br>FilterDropDown.tsx<br>CourseCard.tsx | Implemented search and filtering logic. | Conceptual Class Diagram<br>Enhanced Search Bar UML Diagram<br>Search Sequence Diagram<br>Filter Drop Diagram |
+| Ariel Zurita | Course List (60%) | CourseListView.tsx<br>CourseSchedule.tsx | Implemented logic for adding and removing courses.<br>Implemented course list display. | Conceptual Class Diagram<br>Schedule List Diagram<br>Add Diagram<br>Remove Diagram |
+| Rayan Qadri | Timetable (60%) | ScheduleCalendar.tsx<br>CourseSchedule.tsx | Implemented logic for displaying the course list on a timetable. | Conceptual Class Diagram<br>Calendar Diagram<br>Add Diagram<br>Remove Diagram |
+| Evan Reardon | Enhanced Search (20%)<br>Course List (20%)<br>Timetable (20%) | App.tsx<br>CourseSchedule.tsx | Aided in coming up with the logic for search filters, detecting time conflicts, and converting text-based times into minute-based values.<br>Implemented logic for loading in users’ courses when the app starts. | Filter Diagram<br>Time Conflict Diagram<br>Parse Time Diagram<br>Initialize App Diagram |
 
 ## Software Reuse
 
