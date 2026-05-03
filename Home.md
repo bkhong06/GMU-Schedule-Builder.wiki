@@ -120,6 +120,8 @@ Main Authors: Rayan Qadri (50%) and Evan Reardon (50%)
 
 <img width="805" height="777" alt="Timetable drawio" src="https://github.com/user-attachments/assets/a9b67e4d-ce45-4a8f-9b6d-d43d86a32640" />
 
+<img width="675" height="466" alt="FilterDropDownSequence drawio" src="https://github.com/user-attachments/assets/b584e309-6177-4571-a232-56ded6b59ebb" />
+
 ## Software Reuse
 
 We did not reuse any outside software. 
